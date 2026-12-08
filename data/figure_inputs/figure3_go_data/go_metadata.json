@@ -1,0 +1,120 @@
+{
+  "model": "native-centric Go model",
+  "control_parameter": "temperature",
+  "temperature_scale": "logarithmic",
+  "transition_region_temperature": [
+    1.6,
+    5.0
+  ],
+  "folding_crossover_K": 4.8,
+  "simulation": {
+    "N": 60,
+    "seed": 11,
+    "n_equil_sweeps": 5000,
+    "n_sample_sweeps": 10000,
+    "sample_every": 10,
+    "record_every": 250,
+    "n_blocks": 10,
+    "step_size": 0.2,
+    "temperature_grid": [
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.8999999999999999,
+      1.0,
+      1.1,
+      1.2,
+      1.2999999999999998,
+      1.4,
+      1.5,
+      1.5999999999999999,
+      1.7,
+      1.7,
+      1.9333333333333333,
+      2.1666666666666665,
+      2.4,
+      2.6333333333333333,
+      2.8666666666666667,
+      3.1,
+      3.0,
+      3.3333333333333335,
+      3.6666666666666665,
+      4.0,
+      4.333333333333333,
+      4.666666666666666,
+      5.0,
+      10.0,
+      28.0,
+      46.0,
+      64.0,
+      82.0,
+      100.0
+    ],
+    "r0": 1.0,
+    "k_bond": 100.0,
+    "contact_cut": 1.7,
+    "native_contact_cut": 1.7,
+    "min_sequence_separation": 3,
+    "epsilon_go": 1.0,
+    "sigma_rep": 0.75,
+    "include_backbone_edges": true
+  },
+  "fit": {
+    "guide_method": "PCHIP interpolation of smoothed support points",
+    "C_fit_min": 0.2,
+    "peak_left": 4.15,
+    "peak_right": 6.4,
+    "n_peak_anchors": 5,
+    "eq22_beta": 19.39120868130577,
+    "eq22_Kf": 10.27469678829661,
+    "eq22_n": 19.998277373143743,
+    "eq22_R_squared": 0.4978260563462471,
+    "eq22_F_statistic": 1.4870128049380522,
+    "eq22_p_value": 0.35586171058566324,
+    "eq22_df_model": 2,
+    "eq22_df_residual": 3,
+    "eq22_parameter_statistics": [
+      {
+        "parameter": "beta",
+        "estimate": 19.39120868130577,
+        "standard_error": 3084144395.2194033,
+        "ci95_low": -9815123916.136236,
+        "ci95_high": 9815123954.918653
+      },
+      {
+        "parameter": "Kf",
+        "estimate": 10.27469678829661,
+        "standard_error": 672600320.2580737,
+        "ci95_low": -2140514393.8632483,
+        "ci95_high": 2140514414.412642
+      },
+      {
+        "parameter": "n",
+        "estimate": 19.998277373143743,
+        "standard_error": 1426607497.0666697,
+        "ci95_low": -4540101738.131583,
+        "ci95_high": 4540101778.128139
+      }
+    ],
+    "C_K_guide_inference": "PCHIP guide only; no conventional p-value assigned"
+  },
+  "recommended_plot_limits": {
+    "K": [
+      2.0,
+      12.0
+    ],
+    "C": [
+      0.1877549506974507,
+      0.6386346843896844
+    ]
+  },
+  "files": {
+    "summary": "go_summary.csv",
+    "samples": "go_samples.csv",
+    "fit_curve": "go_fit_curve.csv",
+    "fit_support": "go_fit_support.csv",
+    "eq22_fit_statistics": "go_eq22_fit_statistics.csv",
+    "eq22_parameter_statistics": "go_eq22_parameter_statistics.csv"
+  }
+}

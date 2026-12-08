@@ -1,0 +1,2 @@
+model,n_observations,n_parameters,df_model,df_residual,SSE_fit,SSE_null,R_squared,F_statistic,p_value
+Eq. (22) fit to stable f(K) support values,6,3,2,3,36.6283965733,72.9396597258,0.497826056346,1.48701280494,0.355861710586

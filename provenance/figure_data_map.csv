@@ -1,0 +1,10 @@
+manuscript_figure,source,local_inputs,status
+Figure 1,source_notebooks/Figure1_protein_network_geometry.ipynb,reproduction_work cached metrics and 7q5v structure,notebook ran from saved inputs
+Figure 2,source_notebooks/figure2_cutoff_flexible.ipynb,reproduction_work 7A protein and residue tables,7A run completed with 7A fit and plotting ranges restored; contextual points thinned
+Figure 3,source_notebooks/Figure3_merged_revised.ipynb and data/figure_inputs/figure3_trial_layout.py,data/figure_inputs/figure3_data and figure3_go_data,trial layout matches manuscript image and ran
+Figure 4,source_notebooks/unfolding_analyses_executed.ipynb,reproduction_work/mdcath_subset_KC_work/KC_csv/3d4gE03_byT.csv,notebook ran from saved frame data
+Figure S1,analysis/collapse/plot_figure_s5_ramp_comparison.py,data/figure_inputs/ramp_up_down_current.csv and heating_cooling_current.csv,script ran; visual match to manuscript
+Figure S2,source_notebooks/figure2_cutoff_flexible.ipynb,reproduction_work 12A protein and residue tables,notebook ran from saved inputs
+Figure S3,source_notebooks/supplementary_L_vs_Rg.ipynb,reproduction_work collapse frames and go_L_vs_Rg_paired_frames.csv,notebook ran from saved inputs
+Figure S4,source_notebooks/mdCATH_Supplementary_Data_and_CATH_examples_executed.ipynb,reproduction_work mdCATH summary and selected frame tables,notebook ran; byte-identical to saved original image
+Figure S5,analysis/mdcath/plot_figure_s4_global_response.py,data/mdcath_811.csv,script ran for 811 domains; visual match to manuscript

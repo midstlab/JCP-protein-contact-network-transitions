@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript."
+title: "Protein contact network transitions: code and data"
+authors:
+  - family-names: Atilgan
+    given-names: Ali Rana
+  - family-names: Atilgan
+    given-names: Canan
+preferred-citation:
+  type: article
+  title: "A contact-density transition with nearly invariant local organization defines protein folding and unfolding"
+  authors:
+    - family-names: Atilgan
+      given-names: Ali Rana
+    - family-names: Atilgan
+      given-names: Canan
+  journal: "The Journal of Chemical Physics"
